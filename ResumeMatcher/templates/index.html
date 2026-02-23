@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Resume Matcher</title>
+</head>
+<body>
+
+<h2>Resume vs Job Description Matcher</h2>
+
+<form method="POST" enctype="multipart/form-data">
+
+<label>Upload Resume (PDF)</label><br>
+<input type="file" name="resume" required><br><br>
+
+<label>Paste Job Description</label><br>
+<textarea name="job_desc" rows="10" cols="50"></textarea><br><br>
+
+<input type="submit" value="Check Match">
+
+</form>
+
+{% if score %}
+<h3>Match Score: {{score}} %</h3>
+{% endif %}
+
+</body>
+</html>
